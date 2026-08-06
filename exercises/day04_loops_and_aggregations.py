@@ -25,3 +25,10 @@ print(f"Ortalama Sipariş Tutarı (AOV): {aov:,.2f} TL")
 
 # Büyük Siparişleri Filtreleme: Döngünün içine bir if ekleyerek tutarı (qty * price) 2000 TL ve üzeri olan siparişlerin sadece müşteri adını ve tutarını ekrana yazdır.
 
+print("\nBüyük Siparişler:")
+
+for order in orders:
+    order_total = order["qty"] * order["price"]
+
+    if order_total >= 2000:
+        print(f'{order["customer"]}: {order_total:,.2f} TL')
