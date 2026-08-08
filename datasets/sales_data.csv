@@ -1,0 +1,9 @@
+date,product,category,quantity,unit_price
+2026-07-01,Laptop,Electronics,2,30000
+2026-07-01,Mouse,Accessories,10,750
+2026-07-02,Keyboard,Accessories,5,1500
+2026-07-02,Monitor,Electronics,3,8000
+2026-07-03,Laptop,Electronics,1,30000
+2026-07-03,Mouse,Accessories,8,750
+2026-07-04,Keyboard,Accessories,4,1500
+2026-07-04,Monitor,Electronics,2,8000
